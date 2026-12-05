@@ -10,7 +10,7 @@ I also specialize in advanced AI prompt engineering, using precise commands and 
 
 ### Connect
 
-- 💬 **Discord** — [discord.gg/Hr2D7h98H7](https://discord.gg/Hr2D7h98H7)
+- 💬 **Discord** — [https://discord.gg/DvZEW2bWEZ](https://discord.gg/DvZEW2bWEZ)
 - 🐙 **GitHub** — [@shxerlock](https://github.com/shxerlock/)
 - 📷 **Instagram** — [@piratessocials](https://www.instagram.com/piratessocials)
 - ✉️ **Email** — [shxerlock@proton.me](mailto:shxerlock@proton.me)
