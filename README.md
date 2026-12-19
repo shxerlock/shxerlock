@@ -15,3 +15,5 @@ I also specialize in advanced AI prompt engineering, using precise commands and 
 - 📷 **Instagram** — [@piratessocials](https://www.instagram.com/piratessocials)
 - ✉️ **Email** — [shxerlock@proton.me](mailto:shxerlock@proton.me)
 - 🌐 **Web** — [shxerlock.site](https://shxerlock.site/)
+- ♟️ **FramedChess** — [framedchess.store](https://framedchess.store/)
+- 🚀 **ChessShovel** — [shxerlock.github.io/ChessShovel-v3](https://shxerlock.github.io/ChessShovel-v3/)
